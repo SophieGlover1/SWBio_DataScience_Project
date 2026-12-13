@@ -48,18 +48,3 @@
         Amyloid Status:
           negative
           positive
-
-      
-  #  Sample Overview of Cleaned Dataset:
-n  Neurogranin 	SYT1 	SNAP25 	GAP43  amyloid_group  amyloid_positive 	amyloid_status
-0 	714.4 	46.59 	20.56 	2469.5 	CSF-PET- 	0 	Aβ negative
-1 	867.9 	41.92 	22.23 	3229.6 	CSF-PET- 	0 	Aβ negative
-5 	602.9 	43.83 	18.27 	2165.7 	CSF-PET- 	0 	Aβ negative
-6 	1547.0 	76.75 	25.66 	5477.6 	CSF-PET- 	0 	Aβ negative
-7 	490.6 	41.82 	19.71 	1634.4 	CSF-PET- 	0 	Aβ negative
-... 	... 	... 	... 	... 	... 	... 	...
-391 	1851.0 	85.88 	28.25 	6308.7 	CSF+PET+ 	1 	Aβ positive
-392 	1387.0 	75.22 	25.91 	4499.5 	CSF+PET+ 	1 	Aβ positive
-394 	596.5 	41.81 	21.64 	2085.5 	CSF-PET- 	0 	Aβ negative
-395 	892.1 	48.44 	20.49 	2992.8 	CSF-PET- 	0 	Aβ negative
-396 	1163.0 	67.95 	22.27 	4422.3 	CSF-PET- 	0 	Aβ negative
