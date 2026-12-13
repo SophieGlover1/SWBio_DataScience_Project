@@ -28,24 +28,50 @@
       scipy==1.16.3
       scikit-learn==1.6.1
     
-    
+  # Description of Raw Dataset:
+
+
   #  Description of Cleaned Dataset:
-      317 rows (represents number of participants). 
-      7 columns (represents X and Y variables).
+
+Rows before dropna: 397
+
+Number of NULL values in each column:
+Neurogranin       1
+SYT1             12
+SNAP25           11
+GAP43            22
+amyloid_group    58
+dtype: int64
+
+Rows after dropna: 317
+
+ amyloid_group
+CSF-PET-    212
+CSF+PET-     82
+CSF+PET+     23
+Name: count, dtype: int64
+
+ amyloid_status
+Aβ negative    212
+Aβ positive    105
+Name: count, dtype: int64
+
       
-      Variables:
-        Synaptic proteins:
-          Neurogranin (pg/ml)
-          Synaptotagmin (SYT1) (pM)
-          SNAP25 (pM)
-          GAP43 (pg/ml)
-        Amyloid Group:
-          CSF+PET+ 
-          CSF+PET-
-          CSF-PET-
-        Amyloid Positive:
-          0 = no
-          1 = yes
-        Amyloid Status:
-          negative
-          positive
+7 columns (represents X and Y variables).
+      
+Variables:
+  Synaptic proteins:
+    Neurogranin (pg/ml)
+    Synaptotagmin (SYT1) (pM)
+    SNAP25 (pM)
+    GAP43 (pg/ml)
+  Amyloid Group:
+    CSF+PET+ 
+    CSF+PET-
+    CSF-PET-
+  Amyloid Positive:
+    0 = no
+    1 = yes
+  Amyloid Status:
+    negative
+    positive
