@@ -8,9 +8,10 @@
 
    # Files in this Repository:
       README.md
-      Dataset
-      Individual Project - CSF biomarkers in AD.ipynb
-      Project Report (word doc)
+      Dataset (doi_10_5061_dryad_vdncjsxv4__v20211028.zip)
+      Code (Individual Project - CSF biomarkers in AD.ipynb)
+      Project Report (Data Science Report - Sophie Glover.docx)
+      Figures and Tables produced
       
    # Research Question: 
       Can synaptic proteins distinguish between people with and without signs of amyloid-beta deposition?
